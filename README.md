@@ -1,4 +1,4 @@
-# Digital Twin — Enterprise Intelligence Frontend
+# Enterprise Intelligence Frontend
 
 A Vue 3 + TypeScript + Vite application for the Digital Twin enterprise intelligence platform.
 
