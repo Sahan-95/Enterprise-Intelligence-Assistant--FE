@@ -1,0 +1,11 @@
+services:
+  digital-twin-fe:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: digital-twin-fe
+    ports:
+      - '8080:80'
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
